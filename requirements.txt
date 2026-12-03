@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+requests
+holidays
+statsmodels
+prophet
+xgboost

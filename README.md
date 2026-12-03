@@ -90,4 +90,12 @@ On this simulated series, calendar information improved every model, and SARIMA 
 Run the pipeline on a consenting business's Paystack data. That would also miss cash and other off-platform sales.
 
 ## How to run
-Open `sales_forecasting_paystack.ipynb` in Google Colab and run all cells. Demo mode is the default. For real data, obtain written consent (`consent_letter.md`), add a Colab Secret `PAYSTACK_KEY` and set `USE_DEMO = False`. Demo results may differ slightly because the end date moves with the day you run it and library versions change.
+Open `sales_forecasting_paystack.ipynb` in Google Colab and run all cells. Demo mode is the default. For real data, obtain written consent (`consent_letter.md`), add a Colab Secret `PAYSTACK_KEY` and set `USE_DEMO = False`. The demo end date is fixed at 2 December 2026. Results may still differ slightly across library versions.
+
+## Repository contents
+| File | Purpose |
+|---|---|
+| `sales_forecasting_paystack.ipynb` | Full analysis |
+| `01_sales.png`, `02_calendar.png`, `03_forecast.png` | Charts |
+| `requirements.txt` | Python libraries used |
+| `consent_letter.md` | Consent template for real data |
