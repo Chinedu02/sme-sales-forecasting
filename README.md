@@ -99,3 +99,7 @@ Open `sales_forecasting_paystack.ipynb` in Google Colab and run all cells. Demo 
 | `01_sales.png`, `02_calendar.png`, `03_forecast.png` | Charts |
 | `requirements.txt` | Python libraries used |
 | `consent_letter.md` | Consent template for real data |
+
+## Author
+Okeibunor Marvellous Chinedu  
+GitHub: [@Chinedu02](https://github.com/Chinedu02)
