@@ -100,6 +100,9 @@ Open `sales_forecasting_paystack.ipynb` in Google Colab and run all cells. Demo 
 | `requirements.txt` | Python libraries used |
 | `consent_letter.md` | Consent template for real data |
 
+## Software versions
+Python 3.13.18 (Google Colab). Library versions are listed in `requirements.txt`.
+
 ## Author
 Okeibunor Marvellous Chinedu  
 GitHub: [@Chinedu02](https://github.com/Chinedu02)

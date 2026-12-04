@@ -1,8 +1,8 @@
-numpy
-pandas
+numpy==2.4.6
+pandas==2.2.3
+statsmodels==0.15.0
+prophet==1.5.0
+xgboost==3.4.1
+holidays==0.109
 matplotlib
 requests
-holidays
-statsmodels
-prophet
-xgboost
